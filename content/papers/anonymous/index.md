@@ -1,6 +1,6 @@
 ---
 title: "Equity and Efficiency in Anti-Discrimination Policy: Evidence from an Anonymous Hiring Pilot"
-date: 2025-05-17
+date: 2026-10-08
 tags: ["discrimination","anonymous hiring","field experiment","Finland"]
 author: ["Ohto Kanninen","Sanni Kiviholma","Tuomo Virkola"]
 description: "Study of anonymous hiring using a City of Helsinki pilot program. R&R at The Review of Economics and Statistics."
@@ -19,4 +19,4 @@ Anonymous hiring restricts the information available to hiring managers, potenti
 
 ##### Citation
 
-Ohto Kanninen, Sanni Kiviholma, and Tuomo Virkola. 2025. "Equity and Efficiency in Anti-Discrimination Policy: Evidence from an Anonymous Hiring Pilot."
+Ohto Kanninen, Sanni Kiviholma, and Tuomo Virkola. 2026. "Equity and Efficiency in Anti-Discrimination Policy: Evidence from an Anonymous Hiring Pilot." RFBerlin Discussion Paper 285/26.
